@@ -20,6 +20,12 @@
   .btn { display:inline-block; background:var(--leaf); color:#fff; text-decoration:none; font-weight:800; font-size:1.1rem; padding:15px 26px; border-radius:14px; }
   .btn:hover, .btn:focus { background:var(--green); }
   p.note { margin-top:26px; }
+  .books { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:18px; margin:0 0 30px; }
+  .book { display:flex; flex-direction:column; align-items:center; gap:4px; background:#fff; border:2px solid var(--line); border-radius:18px; padding:18px; text-decoration:none; color:var(--ink); }
+  .book img { height:110px; margin-bottom:6px; }
+  .book strong { color:var(--green); font-size:1.1rem; }
+  .book span { color:var(--leaf); font-weight:700; }
+  .book:hover, .book:focus { border-color:var(--leaf); }
   footer { border-top:2px solid var(--line); margin-top:40px; padding-top:20px; font-size:.95rem; color:#5b6560; }
   a { color:var(--leaf); }
 </style>
@@ -32,8 +38,20 @@
     <figure><img src="/zibbo.png" alt="Zibbo the Triceratops"><figcaption>Zibbo the Triceratops</figcaption></figure>
     <figure><img src="/bucky.png" alt="Bucky the Excavator"><figcaption>Bucky the Excavator</figcaption></figure>
   </div>
+  <h2 style="color:var(--green);margin:10px 0 14px">Our books</h2>
+  <div class="books">
+    <a class="book" href="https://www.amazon.com/dp/B0HSV1TWGR" rel="noopener">
+      <img src="/zibbo.png" alt="">
+      <strong>Dinosaur Mazes and Activity Book</strong>
+      <span>for Kids Ages 4–8 · Get it on Amazon</span>
+    </a>
+    <a class="book" href="https://www.amazon.com/dp/B0HSWBY2KP" rel="noopener">
+      <img src="/bucky.png" alt="">
+      <strong>Construction Mazes and Activity Book</strong>
+      <span>for Kids Ages 4–8 · Get it on Amazon</span>
+    </a>
+  </div>
   <a class="btn" href="/bonus">Get your free bonus printables</a>
-  <p class="note">Find our books on Amazon by searching <strong>Junshara</strong>.</p>
   <footer>
     <a href="mailto:hello@junshara.com">hello@junshara.com</a> · © 2026 Junshara
   </footer>
