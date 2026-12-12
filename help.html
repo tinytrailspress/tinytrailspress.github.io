@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help — Smart Estimated Delivery Date | Junshara Apps</title>
+<meta name="description" content="How to set up and use Smart Estimated Delivery Date on your Shopify store: shipping rules, ZIP overrides, cutoff time, theme setup and troubleshooting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #14181f; --muted: #5b6472; --line: #e4e7ec; --brand: #0f5c4d; --soft: #f5f7f9; --brand-soft: #e7f3ef; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  a { color: var(--brand); }
+  header { border-bottom: 1px solid var(--line); }
+  .nav { max-width: 1040px; margin: 0 auto; padding: 0 24px; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-weight: 700; font-size: 18px; color: var(--ink); text-decoration: none; }
+  .logo span { color: var(--brand); }
+  .nav a.link { color: var(--muted); text-decoration: none; font-size: 15px; margin-left: 24px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 80px; display: grid; grid-template-columns: 220px 1fr; gap: 48px; }
+  aside { position: sticky; top: 24px; align-self: start; font-size: 14px; }
+  aside p { font-weight: 600; margin: 0 0 8px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-size: 12px; }
+  aside a { display: block; color: var(--ink); text-decoration: none; padding: 5px 0; }
+  aside a:hover { color: var(--brand); }
+  h1 { font-size: 38px; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 10px; }
+  .lede { color: var(--muted); font-size: 18px; margin: 0 0 36px; }
+  h2 { font-size: 24px; letter-spacing: -0.01em; margin: 48px 0 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h2:first-of-type { border-top: 0; margin-top: 0; }
+  h3 { font-size: 17px; margin: 24px 0 6px; }
+  p, li { font-size: 16px; }
+  ol, ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  .note { background: var(--brand-soft); border-radius: 10px; padding: 14px 18px; font-size: 15px; margin: 16px 0; }
+  .warn { background: #fff7e6; border-radius: 10px; padding: 14px 18px; font-size: 15px; margin: 16px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; background: var(--soft); }
+  code { background: var(--soft); padding: 1px 6px; border-radius: 4px; font-size: 14px; }
+  details { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+  summary { font-weight: 600; cursor: pointer; }
+  details[open] summary { margin-bottom: 8px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 24px; text-align: center; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--muted); margin: 0 10px; }
+  @media (max-width: 820px) { .wrap { grid-template-columns: 1fr; gap: 0; } aside { position: static; margin-bottom: 24px; } .nav a.link:not(:last-child) { display: none; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="index.html">Junshara <span>Apps</span></a>
+    <nav><a class="link" href="index.html">Apps</a><a class="link" href="mailto:support@junshara.com">Contact</a></nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <aside>
+    <p>On this page</p>
+    <a href="#start">Get started</a>
+    <a href="#rules">Shipping rules</a>
+    <a href="#zip">ZIP overrides</a>
+    <a href="#settings">Time zone and cutoff</a>
+    <a href="#theme">Turn it on in your theme</a>
+    <a href="#customize">Change how it looks</a>
+    <a href="#how">How dates are worked out</a>
+    <a href="#billing">Plan and billing</a>
+    <a href="#troubleshooting">Troubleshooting</a>
+    <a href="#contact">Contact</a>
+  </aside>
+
+  <main>
+    <h1>Smart Estimated Delivery Date help</h1>
+    <p class="lede">Show shoppers when their order will arrive, right on the product page. Setup takes about 5 minutes.</p>
+
+    <div style="position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;margin:0 0 36px;border:1px solid var(--line);">
+      <iframe src="https://www.youtube-nocookie.com/embed/GJhFEVxU0YA" title="Smart Estimated Delivery Date set-up video" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+
+    <h2 id="start">Get started</h2>
+    <ol>
+      <li>Install <strong>Smart Estimated Delivery Date</strong> from the Shopify App Store.</li>
+      <li>Click <strong>Start 14-day free trial</strong> and approve the plan in Shopify. Every feature is included, and nothing is charged until the trial ends.</li>
+      <li>On the app's <strong>Home</strong> page, follow the setup checklist: check your shipping rules, then click <strong>Turn on in theme</strong> and <strong>Save</strong> in the theme editor.</li>
+      <li>Open any product page on your store. The delivery estimate appears under the Buy buttons.</li>
+    </ol>
+    <div class="note">The app adds a starter rule for you (United States to all countries, with five US ZIP zones) so you can see it working straight away. Change it to match how you really ship.</div>
+
+    <h2 id="rules">Shipping rules</h2>
+    <p>Go to <strong>Edit Rules</strong> (or <strong>Shipping Rules</strong> in the app menu). Each rule says:</p>
+    <table>
+      <tr><th>Field</th><th>What it means</th></tr>
+      <tr><td>Ships From</td><td>The country your orders leave from.</td></tr>
+      <tr><td>Ships To</td><td>The shopper's country, or <em>Worldwide (All Countries)</em> as a catch-all.</td></tr>
+      <tr><td>Processing days (min–max)</td><td>Business days to pack and hand the order to the carrier.</td></tr>
+      <tr><td>Shipping days (min–max)</td><td>Days in transit after it leaves you.</td></tr>
+      <tr><td>Ships on weekends</td><td>Tick this only if your warehouse packs and dispatches on Saturday and Sunday.</td></tr>
+    </table>
+    <p>Click <strong>+ Add Rule</strong> to save it. Use <strong>Disable</strong> to switch a rule off without losing it, and <strong>Delete</strong> (then <strong>Confirm delete</strong>) to remove it.</p>
+    <h3>Which rule a shopper gets</h3>
+    <p>A rule for the shopper's own country is always used first. The <em>Worldwide</em> rule is only used for countries that don't have their own rule. You can't add two identical rules for the same origin and destination.</p>
+
+    <h2 id="zip">ZIP and postcode overrides (optional)</h2>
+    <p>Some areas take longer (or less time) than the rest of the country, for example Hawaii, Alaska or remote islands. To give them their own times:</p>
+    <ol>
+      <li>On a rule, click <strong>Zip Rules</strong>.</li>
+      <li>Enter <strong>Zip Code From</strong> and <strong>Zip Code To</strong>. For a single ZIP, use the same value in both.</li>
+      <li>Set the processing and shipping days for that range and click <strong>Save Zip Override</strong>.</li>
+    </ol>
+    <p>If ranges overlap, the <strong>narrowest range wins</strong>. So an override for 96701–96898 (Hawaii) is used even though a wider zone like 80000–99999 also covers it.</p>
+    <p>Shoppers see ZIP-based dates after they click <strong>Check delivery for your ZIP / postcode</strong> on the product page and enter their code. The estimate is then marked "for your area".</p>
+
+    <h2 id="settings">Time zone and order cutoff</h2>
+    <p>Open <strong>Settings</strong> in the app.</p>
+    <ul>
+      <li><strong>Warehouse time zone:</strong> where your team works. New stores start with the time zone from your Shopify settings.</li>
+      <li><strong>Daily order cutoff time:</strong> orders placed after this time start processing on the next business day. Most stores use 5:00 PM.</li>
+    </ul>
+    <p>Click <strong>Save Settings</strong>. A "Settings saved" message confirms it. The countdown on your product pages ("Order within 2h 10m to get it by Thu, Dec 17") counts down to this cutoff.</p>
+
+    <h2 id="theme">Turn it on in your theme</h2>
+    <h3>Automatic placement (recommended)</h3>
+    <ol>
+      <li>On the app's Home page, click <strong>Turn on in theme</strong>. The theme editor opens on a product page.</li>
+      <li>Under <strong>App embeds</strong>, make sure <strong>Delivery date (automatic)</strong> is switched on.</li>
+      <li>Click <strong>Save</strong>.</li>
+    </ol>
+    <p>The estimate is placed under your Add to cart and Buy it now buttons on every product page.</p>
+    <h3>Place it yourself</h3>
+    <p>If you want it somewhere else, in the theme editor open a product template, click <strong>Add block</strong> in the product information section, choose <strong>Delivery date</strong> from Smart Delivery Date, and drag it where you want. Use either the app embed or the block, not both.</p>
+    <div class="note">Works with Online Store 2.0 themes (Dawn, Horizon and other free and paid Shopify themes). The estimate is hidden on gift cards and products that don't require shipping.</div>
+
+    <h2 id="customize">Change how it looks</h2>
+    <p>In the theme editor, click the <strong>Delivery date</strong> app embed (or block) to see its settings:</p>
+    <table>
+      <tr><th>Setting</th><th>Options</th></tr>
+      <tr><td>Layout</td><td>Card with timeline, Card only, or Compact (one line).</td></tr>
+      <tr><td>Accent color</td><td>Any color, to match your brand.</td></tr>
+      <tr><td>Show order-cutoff countdown</td><td>On or off.</td></tr>
+      <tr><td>Text</td><td>Heading, countdown wording, timeline labels (Ordered, Shipped, Delivered) and the ZIP lookup link.</td></tr>
+      <tr><td>Hide when the product is sold out</td><td>On by default.</td></tr>
+    </table>
+    <p>Click <strong>Save</strong> in the theme editor after any change.</p>
+
+    <h2 id="how">How delivery dates are worked out</h2>
+    <ol>
+      <li>Start from today in your warehouse time zone. If it's past your cutoff, or a weekend you don't ship on, start from the next business day.</li>
+      <li>Add your processing days to get the ship date range.</li>
+      <li>Add your shipping days to get the delivery date range.</li>
+    </ol>
+    <p>Weekends are skipped unless the rule says you ship on weekends. Estimates are estimates: carriers can be faster or slower, so set ranges that match what you usually see.</p>
+
+    <h2 id="billing">Plan and billing</h2>
+    <ul>
+      <li>One plan: <strong>$9.99 USD per month</strong> with every feature, after a <strong>14-day free trial</strong>.</li>
+      <li>Billing is through your Shopify invoice. The first charge date is shown on the app's <strong>Plan &amp; billing</strong> page.</li>
+      <li>To cancel, open <strong>Plan &amp; billing</strong>, click <strong>Cancel subscription</strong>, then confirm. Delivery dates stop showing on your store.</li>
+      <li>Uninstalling the app also cancels the plan. Your rules and settings are deleted about 48 hours after you uninstall. See the <a href="privacy-policy.html">privacy policy</a>.</li>
+    </ul>
+
+    <h2 id="troubleshooting">Troubleshooting</h2>
+    <details>
+      <summary>The estimate isn't showing on my product page</summary>
+      <p>Check these in order:</p>
+      <ol>
+        <li>You have at least one <strong>active</strong> shipping rule.</li>
+        <li><strong>Delivery date (automatic)</strong> is switched on under App embeds, and you clicked <strong>Save</strong> in the theme editor.</li>
+        <li>Your free trial or plan is active (see Plan &amp; billing).</li>
+        <li>The product requires shipping, isn't a gift card, and isn't sold out (or turn off "Hide when the product is sold out").</li>
+        <li>You're looking at your <strong>published</strong> theme. App embeds are switched on per theme.</li>
+      </ol>
+      <p>Still not showing? Email <a href="mailto:support@junshara.com">support@junshara.com</a> with your store address and we'll look at it.</p>
+    </details>
+    <details>
+      <summary>The dates look a day off</summary>
+      <p>Check your <strong>time zone</strong> and <strong>cutoff time</strong> in Settings, and whether the rule should include weekends. If it's after your cutoff, dates move to the next business day on purpose.</p>
+    </details>
+    <details>
+      <summary>My ZIP override isn't being used</summary>
+      <p>Make sure the override is on the rule for the shopper's country (for US shoppers, a United States rule if you have one, otherwise the Worldwide rule). Shoppers only see ZIP dates after entering their ZIP in the lookup. If two ranges overlap, the narrower one wins.</p>
+    </details>
+    <details>
+      <summary>The estimate appears in the wrong place</summary>
+      <p>If you added the <strong>Delivery date</strong> block by hand, it shows where you placed it. Remove the block and use the app embed for automatic placement under the Buy buttons, or drag the block to where you want it.</p>
+    </details>
+    <details>
+      <summary>I changed a rule but the product page still shows the old date</summary>
+      <p>Reload the product page. Changes usually appear within a minute.</p>
+    </details>
+
+    <h2 id="contact">Contact</h2>
+    <p>Email <a href="mailto:support@junshara.com">support@junshara.com</a>. We reply within 48 hours, usually sooner.</p>
+  </main>
+</div>
+
+<footer>
+  © 2026 Junshara Apps · <a href="index.html">Apps</a> · <a href="privacy-policy.html">Privacy policy</a>
+</footer>
+
+</body>
+</html>
